@@ -1,0 +1,11 @@
+# MCP (Model Context Protocol) packages
+mcp>=1.0.0
+
+# HTTP client for async requests
+httpx>=0.27.0
+
+# Groq API client (free, fast inference)
+groq>=0.4.0
+
+# Python environment variables
+python-dotenv>=1.0.0
